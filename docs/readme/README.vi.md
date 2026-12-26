@@ -10,7 +10,7 @@
 [![Tải cho Mac](https://img.shields.io/badge/T%E1%BA%A3i-Mac-333333?style=for-the-badge)](#cài-đặt)
 [![Trang chủ](https://img.shields.io/badge/Trang%20ch%E1%BB%A7-duckspace.net-F27A1A?style=for-the-badge)](https://duckspace.net/snapix/)
 
-[![Xem video giới thiệu](../video-vi.jpg)](https://www.youtube.com/watch?v=QfxrQslV0I8)
+[![Xem video giới thiệu](../video-vi.jpg)](https://www.youtube.com/watch?v=TQ6nhsYlNXU)
 
 ![Chú thích ảnh chụp](../screenshots/annotate.webp)
 

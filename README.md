@@ -10,7 +10,7 @@ A light, free app to capture, annotate and record your screen. It waits quietly 
 [![Download for Mac](https://img.shields.io/badge/Download-Mac-333333?style=for-the-badge)](#install)
 [![Website](https://img.shields.io/badge/Website-duckspace.net-F27A1A?style=for-the-badge)](https://duckspace.net/snapix/)
 
-[![Watch the intro video](docs/video-en.jpg)](https://www.youtube.com/watch?v=QfxrQslV0I8)
+[![Watch the intro video](docs/video-en.jpg)](https://www.youtube.com/watch?v=TQ6nhsYlNXU)
 
 ![Annotating a capture](docs/screenshots/annotate.webp)
 
