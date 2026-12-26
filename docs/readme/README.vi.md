@@ -6,7 +6,7 @@
 
 [English](../../README.md) | **Tiếng Việt**
 
-[![Tải cho Windows](https://img.shields.io/badge/T%E1%BA%A3i-Windows-0A7F74?style=for-the-badge)](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe)
+[![Tải cho Windows](https://img.shields.io/badge/T%E1%BA%A3i-Windows-0A7F74?style=for-the-badge)](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-setup.exe)
 [![Tải cho Mac](https://img.shields.io/badge/T%E1%BA%A3i-Mac-333333?style=for-the-badge)](#cài-đặt)
 [![Trang chủ](https://img.shields.io/badge/Trang%20ch%E1%BB%A7-duckspace.net-F27A1A?style=for-the-badge)](https://duckspace.net/snapix/)
 
@@ -18,17 +18,17 @@
 
 | Hệ máy | Tệp |
 | --- | --- |
-| Windows 10 và 11, 64-bit | [Snapix-win.exe](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe) |
+| Windows 10 và 11, 64-bit | [Snapix-setup.exe](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-setup.exe) |
 | macOS 13 trở lên, chip Apple (M1 trở đi) | [Snapix-arm64.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-arm64.dmg) |
 | macOS 13 trở lên, chip Intel | [Snapix-intel.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-intel.dmg) |
 
 **Windows**
 
-1. Tải tệp về và đặt vào thư mục bạn muốn giữ lâu dài. Không cần cài đặt gì thêm.
-2. Mở tệp lên. Snapix hiện ở khay hệ thống.
+1. Tải bộ cài về và chạy. Không cần quyền quản trị.
+2. Mở Snapix. Ứng dụng hiện ở khay hệ thống.
 3. Bấm **PrtSc** rồi kéo chuột qua phần màn hình cần chụp.
 
-Tệp đã được ký số bởi DUCKMARTIANS. Nếu Windows SmartScreen vẫn hiện thông báo vì ứng dụng còn mới, chọn **More info** rồi **Run anyway**.
+Bộ cài đã được ký số bởi DUCKMARTIANS. Nếu Windows SmartScreen vẫn hiện thông báo vì ứng dụng còn mới, chọn **More info** rồi **Run anyway**.
 
 **Mac**
 
