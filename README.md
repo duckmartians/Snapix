@@ -7,6 +7,7 @@ A light, free app to capture, annotate and record your screen. It waits quietly 
 **English** | [Tiếng Việt](docs/readme/README.vi.md)
 
 [![Download for Windows](https://img.shields.io/badge/Download-Windows-0A7F74?style=for-the-badge)](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe)
+[![Download for Mac](https://img.shields.io/badge/Download-Mac-333333?style=for-the-badge)](#install)
 [![Website](https://img.shields.io/badge/Website-duckspace.net-F27A1A?style=for-the-badge)](https://duckspace.net/snapix/)
 
 ![Annotating a capture](docs/screenshots/annotate.webp)
@@ -16,13 +17,22 @@ A light, free app to capture, annotate and record your screen. It waits quietly 
 | System | File |
 | --- | --- |
 | Windows 10 and 11, 64-bit | [Snapix-win.exe](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe) |
-| macOS 13 or later | In preparation |
+| macOS 13 or later, Apple chip (M1 and newer) | [Snapix-arm64.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-arm64.dmg) |
+| macOS 13 or later, Intel chip | [Snapix-intel.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-intel.dmg) |
+
+**Windows**
 
 1. Download the file and put it in a folder where you want to keep it. There is nothing to install.
 2. Open it. Snapix appears in the system tray.
 3. Press **PrtSc** and drag over the part of the screen you want.
 
 The file is signed by DUCKMARTIANS. If Windows SmartScreen still shows a notice because the app is new, choose **More info**, then **Run anyway**.
+
+**Mac**
+
+1. Open the .dmg file and drag Snapix into **Applications**.
+2. Open Snapix. The app is not notarized by Apple yet, so macOS blocks the first launch. Go to **System Settings, Privacy & Security** and click **Open Anyway**.
+3. Allow **Screen Recording** when macOS asks, then open Snapix again. It waits in the menu bar.
 
 ## Features
 
@@ -64,7 +74,7 @@ The file is signed by DUCKMARTIANS. If Windows SmartScreen still shows a notice 
 | **Settings** | **Shortcuts** |
 | ![Settings page](docs/screenshots/settings.webp) | ![Shortcuts](docs/screenshots/shortcuts.webp) |
 
-## Default shortcuts
+## Default shortcuts on Windows
 
 | Action | Keys |
 | --- | --- |
@@ -76,7 +86,7 @@ The file is signed by DUCKMARTIANS. If Windows SmartScreen still shows a notice 
 | Record video | Ctrl + Alt + R |
 | Record full screen now | Ctrl + Alt + Shift + R |
 
-You can change all of them in Settings.
+You can change all of them in Settings. On a Mac the default keys are different: see them in Settings.
 
 ## Privacy
 
@@ -85,8 +95,8 @@ Captures, recordings, erasing and text reading are all processed on your compute
 ## Where things are saved
 
 - Captures and videos: `Documents\Snapix`. You can pick another folder in Settings.
-- Settings: `%APPDATA%\Snapix`.
-- Optional AI and text reading data: `%LOCALAPPDATA%\Snapix`.
+- Settings: `%APPDATA%\Snapix` on Windows, `~/Library/Application Support/Snapix` on a Mac.
+- Optional AI and text reading data: `%LOCALAPPDATA%\Snapix` on Windows, the same folder as the settings on a Mac.
 
 ## Troubleshooting
 

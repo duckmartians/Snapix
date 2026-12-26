@@ -7,6 +7,7 @@
 [English](../../README.md) | **Tiếng Việt**
 
 [![Tải cho Windows](https://img.shields.io/badge/T%E1%BA%A3i-Windows-0A7F74?style=for-the-badge)](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe)
+[![Tải cho Mac](https://img.shields.io/badge/T%E1%BA%A3i-Mac-333333?style=for-the-badge)](#cài-đặt)
 [![Trang chủ](https://img.shields.io/badge/Trang%20ch%E1%BB%A7-duckspace.net-F27A1A?style=for-the-badge)](https://duckspace.net/snapix/)
 
 ![Chú thích ảnh chụp](../screenshots/annotate.webp)
@@ -16,13 +17,22 @@
 | Hệ máy | Tệp |
 | --- | --- |
 | Windows 10 và 11, 64-bit | [Snapix-win.exe](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe) |
-| macOS 13 trở lên | Đang chuẩn bị |
+| macOS 13 trở lên, chip Apple (M1 trở đi) | [Snapix-arm64.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-arm64.dmg) |
+| macOS 13 trở lên, chip Intel | [Snapix-intel.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-intel.dmg) |
+
+**Windows**
 
 1. Tải tệp về và đặt vào thư mục bạn muốn giữ lâu dài. Không cần cài đặt gì thêm.
 2. Mở tệp lên. Snapix hiện ở khay hệ thống.
 3. Bấm **PrtSc** rồi kéo chuột qua phần màn hình cần chụp.
 
 Tệp đã được ký số bởi DUCKMARTIANS. Nếu Windows SmartScreen vẫn hiện thông báo vì ứng dụng còn mới, chọn **More info** rồi **Run anyway**.
+
+**Mac**
+
+1. Mở tệp .dmg và kéo Snapix vào **Applications**.
+2. Mở Snapix. Ứng dụng chưa được Apple công chứng nên macOS chặn ở lần mở đầu. Vào **Cài đặt hệ thống, Quyền riêng tư & Bảo mật** rồi bấm **Vẫn mở**.
+3. Cho phép **Ghi màn hình** khi macOS hỏi, sau đó mở lại Snapix. Ứng dụng nằm ở thanh menu.
 
 ## Tính năng
 
@@ -64,7 +74,7 @@ Tệp đã được ký số bởi DUCKMARTIANS. Nếu Windows SmartScreen vẫn
 | **Cài đặt** | **Phím tắt** |
 | ![Trang cài đặt](../screenshots/settings.webp) | ![Phím tắt](../screenshots/shortcuts.webp) |
 
-## Phím tắt mặc định
+## Phím tắt mặc định trên Windows
 
 | Việc | Phím |
 | --- | --- |
@@ -76,7 +86,7 @@ Tệp đã được ký số bởi DUCKMARTIANS. Nếu Windows SmartScreen vẫn
 | Quay video | Ctrl + Alt + R |
 | Quay ngay toàn màn hình | Ctrl + Alt + Shift + R |
 
-Tất cả đều đổi được trong Cài đặt.
+Tất cả đều đổi được trong Cài đặt. Trên Mac phím mặc định khác một chút, xem trong Cài đặt.
 
 ## Quyền riêng tư
 
@@ -85,8 +95,8 @@ Tất cả đều đổi được trong Cài đặt.
 ## Nơi lưu dữ liệu
 
 - Ảnh và video: `Documents\Snapix`, đổi được trong Cài đặt.
-- Thiết lập: `%APPDATA%\Snapix`.
-- Dữ liệu tẩy AI và nhận chữ (nếu có tải): `%LOCALAPPDATA%\Snapix`.
+- Thiết lập: `%APPDATA%\Snapix` trên Windows, `~/Library/Application Support/Snapix` trên Mac.
+- Dữ liệu tẩy AI và nhận chữ (nếu có tải): `%LOCALAPPDATA%\Snapix` trên Windows, cùng thư mục với thiết lập trên Mac.
 
 ## Khắc phục sự cố
 
