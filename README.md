@@ -1,5 +1,99 @@
+<p align="center"><img src="docs/icon.png" width="96" alt="Snapix"></p>
+
 # Snapix
 
-Ứng dụng chụp màn hình cho Windows và macOS: chọn vùng, chú thích, ghim ảnh lên màn hình, xoá vật thể.
+A light, free app to capture, annotate and record your screen. It waits quietly in the system tray and opens the moment you press a shortcut.
 
-Screenshot app for Windows and macOS: region capture, annotation, pin to screen, object eraser.
+**English** | [Tiếng Việt](docs/readme/README.vi.md)
+
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-0A7F74?style=for-the-badge)](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe)
+[![Website](https://img.shields.io/badge/Website-duckspace.net-F27A1A?style=for-the-badge)](https://duckspace.net/snapix/)
+
+![Annotating a capture](docs/screenshots/annotate.webp)
+
+## Install
+
+| System | File |
+| --- | --- |
+| Windows 10 and 11, 64-bit | [Snapix-win.exe](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe) |
+| macOS 13 or later | In preparation |
+
+1. Download the file and put it in a folder where you want to keep it. There is nothing to install.
+2. Open it. Snapix appears in the system tray.
+3. Press **PrtSc** and drag over the part of the screen you want.
+
+The file is signed by DUCKMARTIANS. If Windows SmartScreen still shows a notice because the app is new, choose **More info**, then **Run anyway**.
+
+## Features
+
+**Capture**
+- Region, full screen, active window, or the last region again.
+- 3 or 5 second timer, so you can open a menu first.
+- Magnifier with pixel coordinates and color code.
+- Scrolling capture: you scroll, Snapix joins the pieces into one long image.
+
+**Annotate**
+- Rectangle, ellipse, arrow, line, pen, highlighter, text and numbered steps.
+- Pixelate private details.
+- Move, edit or delete anything you have drawn, with undo and redo.
+
+**Erase**
+- Quick eraser for plain backgrounds.
+- AI eraser for photos: paint over an object and Snapix fills in what was behind it.
+
+![AI eraser, before and after](docs/screenshots/erase.webp)
+
+**Read text**
+- Pull text out of any capture and copy it.
+
+**Record**
+- Record an area, a window or the full screen to MP4.
+- System sound and microphone, with pause and a countdown.
+
+**Keep at hand**
+- Pin a capture on top of other windows.
+- Library with captures and videos, as a grid or a list.
+- Light and dark themes that follow your system and its accent color.
+- 16 languages.
+
+## Screens
+
+| Capture | Library |
+| --- | --- |
+| ![Capture page](docs/screenshots/capture.webp) | ![Library page](docs/screenshots/library.webp) |
+| **Settings** | **Shortcuts** |
+| ![Settings page](docs/screenshots/settings.webp) | ![Shortcuts](docs/screenshots/shortcuts.webp) |
+
+## Default shortcuts
+
+| Action | Keys |
+| --- | --- |
+| Capture region | PrtSc |
+| Capture full screen | Ctrl + PrtSc |
+| Capture active window | Shift + PrtSc |
+| Repeat last region | Ctrl + Shift + PrtSc |
+| Pin image from clipboard | Ctrl + Alt + V |
+| Record video | Ctrl + Alt + R |
+| Record full screen now | Ctrl + Alt + Shift + R |
+
+You can change all of them in Settings.
+
+## Privacy
+
+Captures, recordings, erasing and text reading are all processed on your computer. Nothing you capture is uploaded. Snapix goes online only to check for updates and to download the AI eraser or text reading data when you ask for it.
+
+## Where things are saved
+
+- Captures and videos: `Documents\Snapix`. You can pick another folder in Settings.
+- Settings: `%APPDATA%\Snapix`.
+- Optional AI and text reading data: `%LOCALAPPDATA%\Snapix`.
+
+## Troubleshooting
+
+- **PrtSc opens the Windows Snipping Tool.** In Windows Settings, go to Accessibility, Keyboard, and turn off the option that uses Print Screen to open screen capture. Or choose another shortcut in Snapix.
+- **The AI eraser button is disabled.** Download its data in Settings first. It is a one-time download of about 216 MB.
+- **A recording has no sound.** Your antivirus may ask before Snapix can use audio devices. Allow it, then record again.
+
+## Contact
+
+Website: [duckspace.net/snapix](https://duckspace.net/snapix/) | YouTube: [@duckmartians](https://www.youtube.com/@duckmartians)

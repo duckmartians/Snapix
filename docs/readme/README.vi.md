@@ -1,0 +1,99 @@
+<p align="center"><img src="../icon.png" width="96" alt="Snapix"></p>
+
+# Snapix
+
+Ứng dụng nhẹ và miễn phí để chụp, chú thích và quay màn hình. Snapix nằm sẵn ở khay hệ thống và mở ra ngay khi bạn bấm phím tắt.
+
+[English](../../README.md) | **Tiếng Việt**
+
+[![Tải cho Windows](https://img.shields.io/badge/T%E1%BA%A3i-Windows-0A7F74?style=for-the-badge)](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe)
+[![Trang chủ](https://img.shields.io/badge/Trang%20ch%E1%BB%A7-duckspace.net-F27A1A?style=for-the-badge)](https://duckspace.net/snapix/)
+
+![Chú thích ảnh chụp](../screenshots/annotate.webp)
+
+## Cài đặt
+
+| Hệ máy | Tệp |
+| --- | --- |
+| Windows 10 và 11, 64-bit | [Snapix-win.exe](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe) |
+| macOS 13 trở lên | Đang chuẩn bị |
+
+1. Tải tệp về và đặt vào thư mục bạn muốn giữ lâu dài. Không cần cài đặt gì thêm.
+2. Mở tệp lên. Snapix hiện ở khay hệ thống.
+3. Bấm **PrtSc** rồi kéo chuột qua phần màn hình cần chụp.
+
+Tệp đã được ký số bởi DUCKMARTIANS. Nếu Windows SmartScreen vẫn hiện thông báo vì ứng dụng còn mới, chọn **More info** rồi **Run anyway**.
+
+## Tính năng
+
+**Chụp**
+- Vùng chọn, toàn màn hình, cửa sổ đang dùng, hoặc chụp lại vùng gần nhất.
+- Hẹn giờ 3 hoặc 5 giây để kịp mở menu.
+- Kính lúp hiện toạ độ điểm ảnh và mã màu.
+- Chụp cuộn: bạn cuộn trang, Snapix ghép lại thành một ảnh dài.
+
+**Chú thích**
+- Khung, hình tròn, mũi tên, đường thẳng, bút vẽ, bút đánh dấu, chữ và số thứ tự.
+- Làm mờ thông tin riêng tư.
+- Di chuyển, sửa hoặc xoá từng nét đã vẽ, có hoàn tác và làm lại.
+
+**Xoá**
+- Tẩy nhanh cho nền trơn.
+- Tẩy AI cho ảnh chụp: tô lên vật thể, Snapix tự lấp phần nền phía sau.
+
+![Tẩy AI, trước và sau](../screenshots/erase.webp)
+
+**Nhận chữ**
+- Lấy chữ từ ảnh chụp và sao chép.
+
+**Quay video**
+- Quay một vùng, một cửa sổ hoặc cả màn hình ra MP4.
+- Thu tiếng máy và micro, có tạm dừng và đếm ngược.
+
+**Luôn trong tầm tay**
+- Ghim ảnh chụp nổi trên các cửa sổ khác.
+- Thư viện ảnh và video, xem dạng lưới hoặc danh sách.
+- Giao diện sáng, tối và màu nhấn theo hệ thống.
+- 16 ngôn ngữ.
+
+## Giao diện
+
+| Chụp | Thư viện |
+| --- | --- |
+| ![Trang chụp](../screenshots/capture.webp) | ![Trang thư viện](../screenshots/library.webp) |
+| **Cài đặt** | **Phím tắt** |
+| ![Trang cài đặt](../screenshots/settings.webp) | ![Phím tắt](../screenshots/shortcuts.webp) |
+
+## Phím tắt mặc định
+
+| Việc | Phím |
+| --- | --- |
+| Chụp vùng chọn | PrtSc |
+| Chụp toàn màn hình | Ctrl + PrtSc |
+| Chụp cửa sổ đang dùng | Shift + PrtSc |
+| Chụp lại vùng gần nhất | Ctrl + Shift + PrtSc |
+| Ghim ảnh từ bộ nhớ tạm | Ctrl + Alt + V |
+| Quay video | Ctrl + Alt + R |
+| Quay ngay toàn màn hình | Ctrl + Alt + Shift + R |
+
+Tất cả đều đổi được trong Cài đặt.
+
+## Quyền riêng tư
+
+Ảnh chụp, video, việc xoá vật thể và nhận chữ đều xử lý ngay trên máy của bạn. Không có nội dung nào bạn chụp bị tải lên mạng. Snapix chỉ dùng mạng để kiểm tra bản mới và để tải dữ liệu tẩy AI hoặc nhận chữ khi bạn yêu cầu.
+
+## Nơi lưu dữ liệu
+
+- Ảnh và video: `Documents\Snapix`, đổi được trong Cài đặt.
+- Thiết lập: `%APPDATA%\Snapix`.
+- Dữ liệu tẩy AI và nhận chữ (nếu có tải): `%LOCALAPPDATA%\Snapix`.
+
+## Khắc phục sự cố
+
+- **Bấm PrtSc lại mở công cụ chụp của Windows.** Vào Cài đặt Windows, mục Trợ năng, Bàn phím, rồi tắt tuỳ chọn dùng phím Print Screen để mở chụp màn hình. Hoặc chọn phím tắt khác trong Snapix.
+- **Nút tẩy AI bị mờ.** Tải dữ liệu của nó trong Cài đặt trước, khoảng 216 MB và chỉ tải một lần.
+- **Video quay không có tiếng.** Phần mềm diệt virus có thể hỏi trước khi cho Snapix dùng thiết bị âm thanh. Hãy cho phép rồi quay lại.
+
+## Liên hệ
+
+Trang chủ: [duckspace.net/snapix](https://duckspace.net/snapix/) | YouTube: [@duckmartians](https://www.youtube.com/@duckmartians)
