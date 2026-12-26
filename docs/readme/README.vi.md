@@ -73,8 +73,12 @@ Bộ cài đã được ký số bởi DUCKMARTIANS. Nếu Windows SmartScreen v
 
 ## Giao diện
 
-| Chụp | Thư viện |
+| Quay màn hình | Chụp cuộn |
 | --- | --- |
+| ![Quay màn hình](../screenshots/record.webp) | ![Chụp cuộn](../screenshots/scroll.webp) |
+| **Lấy chữ** | **Chọn cửa sổ** |
+| ![Lấy chữ](../screenshots/text.webp) | ![Chọn cửa sổ](../screenshots/window.webp) |
+| **Chụp** | **Thư viện** |
 | ![Trang chụp](../screenshots/capture.webp) | ![Trang thư viện](../screenshots/library.webp) |
 | **Cài đặt** | **Phím tắt** |
 | ![Trang cài đặt](../screenshots/settings.webp) | ![Phím tắt](../screenshots/shortcuts.webp) |

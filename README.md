@@ -73,8 +73,12 @@ The installer is signed by DUCKMARTIANS. If Windows SmartScreen still shows a no
 
 ## Screens
 
-| Capture | Library |
+| Record | Scrolling capture |
 | --- | --- |
+| ![Record](docs/screenshots/record.webp) | ![Scrolling capture](docs/screenshots/scroll.webp) |
+| **Read text** | **Pick a window** |
+| ![Read text](docs/screenshots/text.webp) | ![Pick a window](docs/screenshots/window.webp) |
+| **Capture** | **Library** |
 | ![Capture page](docs/screenshots/capture.webp) | ![Library page](docs/screenshots/library.webp) |
 | **Settings** | **Shortcuts** |
 | ![Settings page](docs/screenshots/settings.webp) | ![Shortcuts](docs/screenshots/shortcuts.webp) |
