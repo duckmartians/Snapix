@@ -6,8 +6,7 @@ A light, free app to capture, annotate and record your screen. It waits quietly 
 
 **English** | [Tiếng Việt](docs/readme/README.vi.md)
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-0A7F74?style=for-the-badge)](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe)
-[![Download for Mac](https://img.shields.io/badge/Download-Mac-333333?style=for-the-badge)](#install)
+**A new build is on the way. Downloads will be back shortly.**
 [![Website](https://img.shields.io/badge/Website-duckspace.net-F27A1A?style=for-the-badge)](https://duckspace.net/snapix/)
 
 ![Annotating a capture](docs/screenshots/annotate.webp)
@@ -16,9 +15,9 @@ A light, free app to capture, annotate and record your screen. It waits quietly 
 
 | System | File |
 | --- | --- |
-| Windows 10 and 11, 64-bit | [Snapix-win.exe](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe) |
-| macOS 13 or later, Apple chip (M1 and newer) | [Snapix-arm64.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-arm64.dmg) |
-| macOS 13 or later, Intel chip | [Snapix-intel.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-intel.dmg) |
+| Windows 10 and 11, 64-bit | `Snapix-win.exe` |
+| macOS 13 or later, Apple chip (M1 and newer) | `Snapix-arm64.dmg` |
+| macOS 13 or later, Intel chip | `Snapix-intel.dmg` |
 
 **Windows**
 

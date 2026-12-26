@@ -6,8 +6,7 @@
 
 [English](../../README.md) | **Tiếng Việt**
 
-[![Tải cho Windows](https://img.shields.io/badge/T%E1%BA%A3i-Windows-0A7F74?style=for-the-badge)](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe)
-[![Tải cho Mac](https://img.shields.io/badge/T%E1%BA%A3i-Mac-333333?style=for-the-badge)](#cài-đặt)
+**Bản mới đang được dựng, sẽ có tải lại trong thời gian ngắn.**
 [![Trang chủ](https://img.shields.io/badge/Trang%20ch%E1%BB%A7-duckspace.net-F27A1A?style=for-the-badge)](https://duckspace.net/snapix/)
 
 ![Chú thích ảnh chụp](../screenshots/annotate.webp)
@@ -16,9 +15,9 @@
 
 | Hệ máy | Tệp |
 | --- | --- |
-| Windows 10 và 11, 64-bit | [Snapix-win.exe](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-win.exe) |
-| macOS 13 trở lên, chip Apple (M1 trở đi) | [Snapix-arm64.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-arm64.dmg) |
-| macOS 13 trở lên, chip Intel | [Snapix-intel.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-intel.dmg) |
+| Windows 10 và 11, 64-bit | `Snapix-win.exe` |
+| macOS 13 trở lên, chip Apple (M1 trở đi) | `Snapix-arm64.dmg` |
+| macOS 13 trở lên, chip Intel | `Snapix-intel.dmg` |
 
 **Windows**
 
