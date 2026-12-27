@@ -1,4 +1,4 @@
-<p align="center"><img src="../icon.png" width="96" alt="Snapix"></p>
+![Snapix](../screenshots/cover.vi.webp)
 
 # Snapix
 
