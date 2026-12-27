@@ -7,6 +7,7 @@
 [English](../../README.md) | **Tiếng Việt**
 
 [![Tải cho Windows](https://img.shields.io/badge/T%E1%BA%A3i-Windows-0A7F74?style=for-the-badge)](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-setup.exe)
+[![Tải từ Microsoft Store](https://img.shields.io/badge/T%E1%BA%A3i-Microsoft%20Store-0067B8?style=for-the-badge)](https://apps.microsoft.com/detail/XP9CS49XB2VGCZ)
 [![Tải cho Mac](https://img.shields.io/badge/T%E1%BA%A3i-Mac-333333?style=for-the-badge)](#cài-đặt)
 [![Trang chủ](https://img.shields.io/badge/Trang%20ch%E1%BB%A7-duckspace.net-F27A1A?style=for-the-badge)](https://duckspace.net/snapix/)
 
@@ -18,7 +19,7 @@
 
 | Hệ máy | Tệp |
 | --- | --- |
-| Windows 10 và 11, 64-bit | [Snapix-setup.exe](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-setup.exe) |
+| Windows 10 và 11, 64-bit | [Snapix-setup.exe](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-setup.exe) hoặc [Microsoft Store](https://apps.microsoft.com/detail/XP9CS49XB2VGCZ) |
 | macOS 13 trở lên, chip Apple (M1 trở đi) | [Snapix-arm64.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-arm64.dmg) |
 | macOS 13 trở lên, chip Intel | [Snapix-intel.dmg](https://github.com/duckmartians/Snapix/releases/latest/download/Snapix-intel.dmg) |
 
