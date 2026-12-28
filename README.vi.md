@@ -63,7 +63,7 @@ Bản Windows và bản Mac dùng chung một giao diện. Giao diện trong ả
 
 ### Chú thích ngay tại chỗ chụp
 
-Khung, mũi tên, đường thẳng, bút vẽ, bút đánh dấu, chữ và số thứ tự nằm gọn trong một thanh công cụ dưới vùng chọn. Làm mờ hoặc che thông tin riêng tư bằng khung màu đặc, phóng to ảnh tới 800% để sửa cho chính xác, và di chuyển, sửa hoặc xoá từng nét đã vẽ.
+Khung, mũi tên, đường thẳng, bút vẽ, bút đánh dấu, chữ và số thứ tự nằm gọn trong một thanh công cụ dưới vùng chọn. Làm mờ hoặc che thông tin riêng tư bằng khung màu đặc, phóng to ảnh tới 800% để sửa cho chính xác, hút màu ngay trên ảnh, và di chuyển, sửa hoặc xoá từng nét đã vẽ.
 
 <img alt="Snapix: Chú thích ngay tại chỗ chụp" src="docs/screenshots/vi/annotate.webp" width="760">
 

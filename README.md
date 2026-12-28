@@ -63,7 +63,7 @@ The Windows and Mac versions share the same interface. The pictures show the Win
 
 ### Annotate right where you capture
 
-Rectangles, arrows, lines, pen, highlighter, text and numbered steps appear in one toolbar under your selection. Pixelate private details or hide them under a solid shape, zoom in up to 800% for precise edits, and move, edit or delete anything you have drawn.
+Rectangles, arrows, lines, pen, highlighter, text and numbered steps appear in one toolbar under your selection. Pixelate private details or hide them under a solid shape, zoom in up to 800% for precise edits, pick any color straight from the picture, and move, edit or delete anything you have drawn.
 
 <img alt="Snapix: Annotate right where you capture" src="docs/screenshots/en/annotate.webp" width="760">
 

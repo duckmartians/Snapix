@@ -16,6 +16,7 @@
 - Rectangle, ellipse, arrow, line, pen, highlighter, text and numbered steps.
 - Pixelate private details, or hide them under a solid shape: square, rounded, pill or oval.
 - Zoom in up to 800% while you edit. The saved picture keeps its original size.
+- Pick a color from the picture with the eyedropper next to the color wheel (key C). A magnifier shows the exact pixel and its color code.
 - Move, edit or delete anything you have drawn, with undo and redo.
 
 **Erase**

@@ -16,6 +16,7 @@
 - Khung, hình tròn, mũi tên, đường thẳng, bút vẽ, bút đánh dấu, chữ và số thứ tự.
 - Làm mờ thông tin riêng tư, hoặc che bằng khung màu đặc: vuông, bo góc, bo tròn, elip.
 - Phóng to ảnh tới 800% để sửa cho chính xác. Ảnh lưu ra vẫn giữ cỡ gốc.
+- Hút màu ngay trên ảnh bằng nút ống hút cạnh vòng màu (phím C). Kính lúp hiện đúng điểm ảnh và mã màu.
 - Di chuyển, sửa hoặc xoá từng nét đã vẽ, có hoàn tác và làm lại.
 
 **Xoá**
