@@ -47,7 +47,8 @@ The installer is signed by DUCKMARTIANS. If Windows SmartScreen still shows a no
 
 **Annotate**
 - Rectangle, ellipse, arrow, line, pen, highlighter, text and numbered steps.
-- Pixelate private details.
+- Pixelate private details, or hide them under a solid shape: square, rounded, pill or oval.
+- Zoom in up to 800% while you edit. The saved picture keeps its original size.
 - Move, edit or delete anything you have drawn, with undo and redo.
 
 **Erase**
@@ -112,6 +113,7 @@ Captures, recordings, erasing and text reading are all processed on your compute
 
 - **PrtSc opens the Windows Snipping Tool.** In Windows Settings, go to Accessibility, Keyboard, and turn off the option that uses Print Screen to open screen capture. Or choose another shortcut in Snapix.
 - **The AI eraser button is disabled.** Download its data in Settings first. It is a one-time download of about 216 MB.
+- **The AI eraser says "LoadLibraryExW failed".** Your computer is missing the Visual C++ library. Since version 1.0.2 the installer includes it, so install the latest version over the old one.
 - **A recording has no sound.** Your antivirus may ask before Snapix can use audio devices. Allow it, then record again.
 
 ## Contact

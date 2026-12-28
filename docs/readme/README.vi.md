@@ -47,7 +47,8 @@ Bộ cài đã được ký số bởi DUCKMARTIANS. Nếu Windows SmartScreen v
 
 **Chú thích**
 - Khung, hình tròn, mũi tên, đường thẳng, bút vẽ, bút đánh dấu, chữ và số thứ tự.
-- Làm mờ thông tin riêng tư.
+- Làm mờ thông tin riêng tư, hoặc che bằng khung màu đặc: vuông, bo góc, bo tròn, elip.
+- Phóng to ảnh tới 800% để sửa cho chính xác. Ảnh lưu ra vẫn giữ cỡ gốc.
 - Di chuyển, sửa hoặc xoá từng nét đã vẽ, có hoàn tác và làm lại.
 
 **Xoá**
@@ -112,6 +113,7 @@ Tất cả đều đổi được trong Cài đặt. Trên Mac phím mặc đị
 
 - **Bấm PrtSc lại mở công cụ chụp của Windows.** Vào Cài đặt Windows, mục Trợ năng, Bàn phím, rồi tắt tuỳ chọn dùng phím Print Screen để mở chụp màn hình. Hoặc chọn phím tắt khác trong Snapix.
 - **Nút tẩy AI bị mờ.** Tải dữ liệu của nó trong Cài đặt trước, khoảng 216 MB và chỉ tải một lần.
+- **Tẩy AI báo lỗi "LoadLibraryExW failed".** Máy thiếu thư viện Visual C++. Từ bản 1.0.2 bộ cài đã kèm sẵn, bạn chỉ cần cài đè bản mới nhất.
 - **Video quay không có tiếng.** Phần mềm diệt virus có thể hỏi trước khi cho Snapix dùng thiết bị âm thanh. Hãy cho phép rồi quay lại.
 
 ## Liên hệ
