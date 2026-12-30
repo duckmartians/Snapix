@@ -10,7 +10,7 @@
 - Vùng chọn, toàn màn hình, cửa sổ đang dùng, hoặc chụp lại vùng gần nhất.
 - Hẹn giờ 3 hoặc 5 giây để kịp mở menu.
 - Kính lúp hiện toạ độ điểm ảnh và mã màu.
-- Chụp cuộn: bạn cuộn trang, Snapix ghép lại thành một ảnh dài.
+- Chụp cuộn: Snapix ghép các phần lại thành một ảnh dài. Trên Windows trang tự cuộn, bạn có thể tạm dừng để tự cuộn tay, hoặc tắt trong Cài đặt > Lưu ảnh. Trên Mac bạn tự cuộn trang.
 
 **Chú thích**
 - Khung, hình tròn, mũi tên, đường thẳng, bút vẽ, bút đánh dấu, chữ và số thứ tự.

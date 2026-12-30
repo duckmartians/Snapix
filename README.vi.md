@@ -87,7 +87,7 @@ Quay một vùng, một cửa sổ hoặc cả màn hình thành MP4, kèm tiế
 
 ### Chụp trọn trang dài
 
-Khoanh khung một lần rồi cuộn trang như bình thường. Snapix ghép các phần lại thành một ảnh dài liền mạch.
+Khoanh khung một lần. Trên Windows, Snapix tự cuộn trang với tốc độ vừa phải, bạn chỉ việc bấm Xong khi đủ. Trên Mac, bạn cuộn trang như bình thường. Các phần được ghép thành một ảnh dài liền mạch.
 
 <img alt="Snapix: Chụp trọn trang dài" src="docs/screenshots/vi/scroll.webp" width="760">
 

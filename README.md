@@ -87,7 +87,7 @@ Record an area, a window or the full screen to MP4 with system sound and microph
 
 ### Capture a whole long page
 
-Draw the frame once, then scroll the page as usual. Snapix joins the pieces into one long, seamless image.
+Draw the frame once. On Windows, Snapix scrolls the page for you at the right speed: just press Done when you have enough. On Mac, scroll the page as usual. The pieces are joined into one long, seamless image.
 
 <img alt="Snapix: Capture a whole long page" src="docs/screenshots/en/scroll.webp" width="760">
 
