@@ -10,6 +10,7 @@
 - Vùng chọn, toàn màn hình, cửa sổ đang dùng, hoặc chụp lại vùng gần nhất.
 - Hẹn giờ 3 hoặc 5 giây để kịp mở menu.
 - Kính lúp hiện toạ độ điểm ảnh và mã màu.
+- Nhiều màn hình: bấm phím chụp thì mọi màn hình cùng tối đi. Khoanh ở màn nào cũng được, Esc là đóng hết.
 - Chụp cuộn: Snapix ghép các phần lại thành một ảnh dài. Trên Windows trang tự cuộn, bạn có thể tạm dừng để tự cuộn tay, hoặc tắt trong Cài đặt > Lưu ảnh. Trên Mac bạn tự cuộn trang.
 
 **Chú thích**

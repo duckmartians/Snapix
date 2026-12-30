@@ -75,7 +75,7 @@ Paint over something you do not want and Snapix fills in what was behind it. Sev
 
 ### Capture or record, your way
 
-Region, full screen, active window, timer, video of any area, or record the whole screen at once.
+Region, full screen, active window, timer, video of any area, or record the whole screen at once. With several screens, press the key once and select on any of them.
 
 <img alt="Snapix: Capture or record, your way" src="docs/screenshots/en/capture.webp" width="760">
 

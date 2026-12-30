@@ -75,7 +75,7 @@ Tô lên thứ bạn không muốn thấy, Snapix tự lấp phần nền phía 
 
 ### Chụp hay quay, tuỳ bạn
 
-Vùng chọn, toàn màn hình, cửa sổ đang dùng, hẹn giờ, quay video một vùng hoặc quay ngay cả màn hình.
+Vùng chọn, toàn màn hình, cửa sổ đang dùng, hẹn giờ, quay video một vùng hoặc quay ngay cả màn hình. Máy có nhiều màn hình thì bấm phím một lần rồi khoanh ở màn nào cũng được.
 
 <img alt="Snapix: Chụp hay quay, tuỳ bạn" src="docs/screenshots/vi/capture.webp" width="760">
 

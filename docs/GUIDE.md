@@ -10,6 +10,7 @@
 - Region, full screen, active window, or the last region again.
 - 3 or 5 second timer, so you can open a menu first.
 - Magnifier with pixel coordinates and color code.
+- Several screens: every screen dims when you press the capture key. Select on any of them; Esc closes them all.
 - Scrolling capture: Snapix joins the pieces into one long image. On Windows it scrolls the page by itself; you can pause it and scroll by hand, or turn this off in Settings > Saving. On Mac you scroll the page.
 
 **Annotate**
